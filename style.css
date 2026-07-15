@@ -1,0 +1,301 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0F172A;
+    color:#F8FAFC;
+}
+
+/* Navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(15,23,42,.8);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:#38BDF8;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:#38BDF8;
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8%;
+    gap:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-text h1 span{
+    color:#38BDF8;
+}
+
+.hero-text h3{
+    font-size:28px;
+    color:#94A3B8;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+    max-width:600px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    margin-right:15px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    background:#3B82F6;
+    color:white;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.secondary{
+    background:transparent;
+    border:2px solid #38BDF8;
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #38BDF8;
+    box-shadow:0 0 40px rgba(56,189,248,.4);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        margin-top:15px;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .hero-text h3{
+        font-size:22px;
+    }
+
+    .hero-image img{
+        width:250px;
+        height:250px;
+    }
+}
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#38BDF8;
+}
+
+.about-text{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skills-grid,
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.skill-card,
+.project-card,
+.education-card{
+    background:#1E293B;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.education-card:hover{
+    transform:translateY(-8px);
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+form input,
+form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+form button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#3B82F6;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+}
+.social{
+    margin-top:25px;
+    display:flex;
+    gap:20px;
+}
+
+.social a{
+    text-decoration:none;
+    color:white;
+    background:#2563eb;
+    padding:12px 22px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+.project-card{
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.project-card h3{
+    color:#38BDF8;
+    margin-bottom:12px;
+}
+
+.project-card p{
+    color:#CBD5E1;
+}
+#themeToggle{
+    background:#3B82F6;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.light-mode{
+    background:#ffffff;
+    color:#111827;
+}
+
+.light-mode .navbar{
+    background:rgba(255,255,255,.9);
+}
+
+.light-mode .project-card,
+.light-mode .skill-card,
+.light-mode .education-card{
+    background:#f1f5f9;
+    color:#111827;
+}
+#topbtn{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:12px 18px;
+border:none;
+border-radius:50%;
+background:#3B82F6;
+color:white;
+cursor:pointer;
+display:none;
+}
